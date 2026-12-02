@@ -134,7 +134,8 @@
   "hero": "https://i.pinimg.com/originals/33/cf/86/33cf86505914b205cde2de72b6065f0f.jpg",
   "date": "2026-11-30",
   "promoted": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-02"
   ]
  },
  {
@@ -221,6 +222,52 @@
   "date": "2026-11-30",
   "promoted": [
    "2026-11-30"
+  ]
+ },
+ {
+  "slug": "cozy-home-gifts-under-50",
+  "name": "Cozy Home Gifts Under $50",
+  "board": "Home Gift Ideas",
+  "lead": "Giftable cozy home finds, each under $50: a plush sherpa throw, a candle warmer lamp, oversized stoneware mugs, a wood-grain aroma diffuser and fuzzy slippers.",
+  "alt": "Cozy home gift ideas collage: cream sherpa throw blanket, candle warmer lamp, stoneware mug set, wood grain essential oil diffuser and fuzzy slippers.",
+  "pin_title": "Cozy Home Gifts Under $50 | Hygge Gift Ideas for Her",
+  "pin_desc": "Cozy home gift ideas under $50: a plush sherpa throw blanket, a candle warmer lamp, a set of oversized stoneware mugs, a wood-grain essential oil diffuser and fuzzy memory foam slippers. Shop every piece at the link. Christmas gift ideas for her, gifts for the homebody, hygge gifts, housewarming gift ideas, cozy gifts for mom. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Sherpa throw",
+    "asin": "B075FDX4BB",
+    "name": "PAVILIA Sherpa Fleece Throw Blanket",
+    "img": "https://m.media-amazon.com/images/I/81KbwWsIc8L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Candle warmer lamp",
+    "asin": "B0CTJGJL2T",
+    "name": "GODONLIF Candle Warmer Lamp with Timer",
+    "img": "https://m.media-amazon.com/images/I/810vcJJDrkL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Mug set",
+    "asin": "B08HVLJBF6",
+    "name": "Bosmarlin Stoneware Mug Set of 2",
+    "img": "https://m.media-amazon.com/images/I/61arMkVIFCL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Diffuser",
+    "asin": "B07CZDNPPY",
+    "name": "BZseed Wood Grain Aroma Diffuser",
+    "img": "https://m.media-amazon.com/images/I/713iDCVW9xL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Fuzzy slippers",
+    "asin": "B0BYNYWKC7",
+    "name": "EverFoams Fuzzy Memory Foam Slippers",
+    "img": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1000_.jpg"
+   }
+  ],
+  "hero": "https://i.pinimg.com/originals/1f/6b/7e/1f6b7effce810df276ea21638295e201.jpg",
+  "date": "2026-12-02",
+  "promoted": [
+   "2026-12-02"
   ]
  }
 ]
