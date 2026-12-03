@@ -314,6 +314,53 @@
   "hero": "https://i.pinimg.com/originals/df/bc/92/dfbc9259edfb6cca9ef2e88c406a7c6f.jpg",
   "date": "2026-12-03",
   "promoted": [
+   "2026-12-03",
+   "2026-12-03"
+  ]
+ },
+ {
+  "slug": "housewarming-gift-ideas",
+  "name": "Housewarming Gift Ideas",
+  "board": "Home Gift Ideas",
+  "lead": "Thoughtful housewarming gifts for a new home: a classic coir welcome mat, an acacia wood serving board, a neutral ceramic vase set, faux eucalyptus plants and soft waffle dish towels, all together for under $100.",
+  "alt": "Housewarming gift ideas collage: coir welcome doormat, acacia wood serving board, neutral ceramic vase set, faux eucalyptus potted plants and beige waffle dish towels.",
+  "pin_title": "Housewarming Gift Ideas for a New Home | Cozy Gifts Under $100",
+  "pin_desc": "Housewarming gift ideas for a new home: a coir welcome doormat, an acacia wood serving board, a neutral ceramic vase set, faux eucalyptus plants and cotton waffle dish towels. Easy, giftable decor they will actually use. Shop every piece at the link. Housewarming gift ideas, new home gifts, first apartment gifts, gifts for new homeowners, cozy home gifts. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Welcome mat",
+    "asin": "B07THN5B78",
+    "name": "PLUS Haven Coco Coir Welcome Doormat",
+    "img": "https://m.media-amazon.com/images/I/91-5zC8n2yL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Serving board",
+    "asin": "B0B1VZHCFS",
+    "name": "Home Beets Acacia Wood Serving Board with Handle",
+    "img": "https://m.media-amazon.com/images/I/91q5kZk7jIL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Vase set",
+    "asin": "B0DFWMH1VM",
+    "name": "ooit Neutral Ceramic Vase Set of 3",
+    "img": "https://m.media-amazon.com/images/I/61oKILIc1wL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Faux plants",
+    "asin": "B08ZSXD1BR",
+    "name": "Coferset Faux Eucalyptus Potted Plants (2 pack)",
+    "img": "https://m.media-amazon.com/images/I/81b0GCf0zdL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Dish towels",
+    "asin": "B07WK1BMQF",
+    "name": "Homaxy Cotton Waffle Weave Dish Towels (4 pack)",
+    "img": "https://m.media-amazon.com/images/I/817rTTizh4L._AC_SL1000_.jpg"
+   }
+  ],
+  "hero": "https://i.pinimg.com/originals/b7/0b/b0/b70bb02879d125bdabee1823b3b96dfd.jpg",
+  "date": "2026-12-03",
+  "promoted": [
    "2026-12-03"
   ]
  }
