@@ -136,7 +136,8 @@
   "promoted": [
    "2026-11-30",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ]
  },
  {
@@ -404,6 +405,52 @@
     "asin": "B0CSP2QJ5F",
     "name": "Black Metal Farmhouse Candle Lanterns (set of 2)",
     "img": "https://m.media-amazon.com/images/I/71u-eG0JhuL._AC_SL1000_.jpg"
+   }
+  ],
+  "date": "2026-12-04",
+  "promoted": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "slug": "hygge-gift-basket-for-her",
+  "name": "Hygge Gift Basket for Her",
+  "board": "Home Gift Ideas",
+  "lead": "A hygge gift basket for her, built for slow evenings in: a chunky cable knit throw, a glass teapot with infuser, stoneware mugs, fuzzy cloud socks and a bamboo bathtub tray, all for around $150.",
+  "hero": "https://i.pinimg.com/originals/6b/3e/30/6b3e302d2fa7b71358ff6abaaf231e95.jpg",
+  "alt": "Hygge gift basket for her collage: cream cable knit throw blanket, glass teapot with infuser, beige stoneware mug set, fuzzy cloud socks and bamboo bathtub tray.",
+  "pin_title": "Hygge Gift Basket for Her | Cozy Self-Care Gift Ideas",
+  "pin_desc": "Build a hygge gift basket for her: a chunky cable knit throw, a glass teapot with infuser, a set of stoneware mugs, fuzzy cloud socks and a bamboo bathtub tray. Cozy, giftable home pieces for slow evenings in. Shop every piece at the link. Hygge gift basket, gifts for her, cozy gift ideas, self care gift basket, Christmas gifts for women. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Knit throw",
+    "asin": "B0HDCND6JZ",
+    "name": "Amélie Home Cable Faux Sherpa Knit Throw",
+    "img": "https://m.media-amazon.com/images/I/816Q98Er5tL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Glass teapot",
+    "asin": "B01LZSA84J",
+    "name": "HIWARE Glass Teapot with Removable Infuser",
+    "img": "https://m.media-amazon.com/images/I/71TkR7JSRnL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Mug set",
+    "asin": "B0DPGF2NX7",
+    "name": "Ava Nord Stoneware Coffee Mugs (set of 4)",
+    "img": "https://m.media-amazon.com/images/I/71rinQl1raL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Cloud socks",
+    "asin": "B09319MZJN",
+    "name": "Unboxme Fuzzy Cloud Socks for Women",
+    "img": "https://m.media-amazon.com/images/I/81pYp1eOk0L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Bath tray",
+    "asin": "B0CBXLYHJG",
+    "name": "Banlilu Bamboo Bathtub Tray Caddy",
+    "img": "https://m.media-amazon.com/images/I/61WBoa9RRsL._AC_SL1000_.jpg"
    }
   ],
   "date": "2026-12-04",
