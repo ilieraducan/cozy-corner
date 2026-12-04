@@ -315,7 +315,8 @@
   "date": "2026-12-03",
   "promoted": [
    "2026-12-03",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ]
  },
  {
@@ -362,6 +363,52 @@
   "date": "2026-12-03",
   "promoted": [
    "2026-12-03"
+  ]
+ },
+ {
+  "slug": "red-green-christmas-mantel",
+  "name": "Red & Green Christmas Mantel",
+  "board": "Christmas Home Decor",
+  "lead": "A classic red and green Christmas mantel: a pre-lit pine garland with berries and pine cones, red cable knit stockings, black metal stocking holders, red flameless pillar candles and black farmhouse lanterns, all for under $200.",
+  "hero": "https://i.pinimg.com/originals/56/d8/e4/56d8e46731ae6baf78c1cabf6bdf53aa.jpg",
+  "alt": "Red and green Christmas mantel decor collage: pre-lit pine garland with berries, red cable knit Christmas stockings, black metal stocking holders, red flameless pillar candles and black metal lanterns.",
+  "pin_title": "Christmas Mantel Decor Ideas | Red & Green Traditional Fireplace",
+  "pin_desc": "Red and green Christmas mantel decor: a 9 ft pre-lit garland with pine cones and berries, red cable knit stockings, black metal stocking holders, red flameless pillar candles and black farmhouse lanterns. A classic, cozy fireplace look for under $200. Shop every piece at the link. Christmas mantel decor, Christmas fireplace decor, traditional Christmas decor, Christmas stockings ideas, red and green Christmas. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Lit garland",
+    "asin": "B0FCYDYBQ8",
+    "name": "9 ft Pre-Lit Christmas Garland with Pine Cones & Berries",
+    "img": "https://m.media-amazon.com/images/I/81muwNEmW6L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Knit stockings",
+    "asin": "B0B42BTXLK",
+    "name": "Fesciory Red Cable Knit Christmas Stockings (6 pack)",
+    "img": "https://m.media-amazon.com/images/I/91qrk9faRML._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Stocking holders",
+    "asin": "B0D8KXXP25",
+    "name": "Black Metal Christmas Stocking Holders (6 pack)",
+    "img": "https://m.media-amazon.com/images/I/71vFYUQzg9L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Red candles",
+    "asin": "B0D2189GB9",
+    "name": "Red Flameless Flickering LED Pillar Candles (set of 3)",
+    "img": "https://m.media-amazon.com/images/I/71xXAedkNcL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Lanterns",
+    "asin": "B0CSP2QJ5F",
+    "name": "Black Metal Farmhouse Candle Lanterns (set of 2)",
+    "img": "https://m.media-amazon.com/images/I/71u-eG0JhuL._AC_SL1000_.jpg"
+   }
+  ],
+  "date": "2026-12-04",
+  "promoted": [
+   "2026-12-04"
   ]
  }
 ]
