@@ -409,7 +409,8 @@
   ],
   "date": "2026-12-04",
   "promoted": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ]
  },
  {
@@ -425,7 +426,7 @@
    {
     "role": "Knit throw",
     "asin": "B0HDCND6JZ",
-    "name": "Amélie Home Cable Faux Sherpa Knit Throw",
+    "name": "Am\u00e9lie Home Cable Faux Sherpa Knit Throw",
     "img": "https://m.media-amazon.com/images/I/816Q98Er5tL._AC_SL1000_.jpg"
    },
    {
@@ -456,6 +457,52 @@
   "date": "2026-12-04",
   "promoted": [
    "2026-12-04"
+  ]
+ },
+ {
+  "slug": "black-gold-nye-party-table",
+  "name": "Black & Gold NYE Party Table",
+  "board": "New Year's Eve Party Decor",
+  "lead": "A black and gold New Year's Eve party table you can set at home: a glitter foil table runner, gold reef chargers, foil napkins, Happy New Year block signs and tall gold candle holders, all for under $100.",
+  "hero": "https://i.pinimg.com/originals/36/ff/c0/36ffc079db4e221c92fdc5c8ff2bc4ff.jpg",
+  "alt": "Black and gold New Year's Eve party table decor collage: black and gold glitter table runner, gold reef charger plates, black gold foil napkins, Happy New Year wooden block centerpiece signs and gold taper candle holders.",
+  "pin_title": "Black & Gold New Year's Eve Party Decor | NYE Table Decor",
+  "pin_desc": "Set a black and gold New Year's Eve party table at home: a glitter foil table runner, gold reef charger plates, black and gold foil napkins, Happy New Year wooden block signs and tall gold taper candle holders. Shop every piece at the link. New Year's Eve party decor, NYE table decor, New Years Eve party ideas, black and gold party decorations. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Table runner",
+    "asin": "B0CFHGL33K",
+    "name": "Snowkingdom Black & Gold Glitter Foil Table Runners (2 pack)",
+    "img": "https://m.media-amazon.com/images/I/91OIIY0a3+L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Gold chargers",
+    "asin": "B07SVCRRPM",
+    "name": "MAONAME Gold Reef Charger Plates (set of 6)",
+    "img": "https://m.media-amazon.com/images/I/81X2g64FVDL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Foil napkins",
+    "asin": "B0FRFQDZ2L",
+    "name": "IANFEPH Black & Gold Foil New Year's Eve Napkins (100 pack)",
+    "img": "https://m.media-amazon.com/images/I/81yxIW+qUtL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Centerpiece signs",
+    "asin": "B0HJ4CJ45J",
+    "name": "Moucuny Happy New Year Wooden Block Signs (4 pcs)",
+    "img": "https://m.media-amazon.com/images/I/81Ch+AO0y4L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Candle holders",
+    "asin": "B0H2VJJ6CG",
+    "name": "SUJUN Gold Taper Candle Holders (set of 3)",
+    "img": "https://m.media-amazon.com/images/I/81n4UxtmoXL._AC_SL1000_.jpg"
+   }
+  ],
+  "date": "2026-12-05",
+  "promoted": [
+   "2026-12-05"
   ]
  }
 ]
