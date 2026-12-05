@@ -317,7 +317,8 @@
   "promoted": [
    "2026-12-03",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ]
  },
  {
@@ -426,7 +427,7 @@
    {
     "role": "Knit throw",
     "asin": "B0HDCND6JZ",
-    "name": "Am\u00e9lie Home Cable Faux Sherpa Knit Throw",
+    "name": "Amélie Home Cable Faux Sherpa Knit Throw",
     "img": "https://m.media-amazon.com/images/I/816Q98Er5tL._AC_SL1000_.jpg"
    },
    {
@@ -498,6 +499,52 @@
     "asin": "B0H2VJJ6CG",
     "name": "SUJUN Gold Taper Candle Holders (set of 3)",
     "img": "https://m.media-amazon.com/images/I/81n4UxtmoXL._AC_SL1000_.jpg"
+   }
+  ],
+  "date": "2026-12-05",
+  "promoted": [
+   "2026-12-05"
+  ]
+ },
+ {
+  "slug": "gifts-for-the-homebody",
+  "name": "Gifts for the Homebody",
+  "board": "Home Gift Ideas",
+  "lead": "Cozy gift ideas for the homebody who loves a night in: a chunky knit throw, boucle pillow covers, a pair of ceramic table lamps, warm curtain fairy lights and a handmade knit pouf, all in soft neutral tones.",
+  "hero": "https://i.pinimg.com/originals/e2/05/1d/e2051dd35cef43beceab963d99960772.jpg",
+  "alt": "Gifts for the homebody collage: cream chunky knit throw, boucle pillow covers, ceramic table lamp set, warm curtain fairy lights and knit pouf.",
+  "pin_title": "Gifts for the Homebody | Cozy Home Gift Ideas for Christmas",
+  "pin_desc": "Cozy gift ideas for the homebody who loves a night in: a chunky knit throw, boucle pillow covers, a pair of ceramic table lamps, warm curtain fairy lights and a handmade knit pouf. Soft, neutral, giftable home decor. Shop every piece at the link. Gifts for homebodies, cozy gift ideas, Christmas gifts for the home, hygge gifts, home decor gift ideas. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Chunky knit throw",
+    "asin": "B0BR728TB6",
+    "name": "L'AGRATY Chunky Knit Throw Blanket",
+    "img": "https://m.media-amazon.com/images/I/81FqA9daRlL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Boucle pillows",
+    "asin": "B0BYMLF7KP",
+    "name": "Foindtower Boucle Throw Pillow Covers",
+    "img": "https://m.media-amazon.com/images/I/81vHjX371mL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Table lamps",
+    "asin": "B0C4SZBN64",
+    "name": "PoKat Modern Ceramic Table Lamp Set (pair)",
+    "img": "https://m.media-amazon.com/images/I/71aniBi4LBL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Fairy lights",
+    "asin": "B0D2XPRK9T",
+    "name": "Dazzle Bright Curtain Fairy Lights",
+    "img": "https://m.media-amazon.com/images/I/81w0NeLSIxL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Knit pouf",
+    "asin": "B0CKYZGZS5",
+    "name": "Round Handmade Knit Pouf",
+    "img": "https://m.media-amazon.com/images/I/71lhReEvk2L._AC_SL1000_.jpg"
    }
   ],
   "date": "2026-12-05",
