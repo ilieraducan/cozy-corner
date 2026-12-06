@@ -412,7 +412,8 @@
   "date": "2026-12-04",
   "promoted": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ]
  },
  {
@@ -551,6 +552,52 @@
   "date": "2026-12-05",
   "promoted": [
    "2026-12-05"
+  ]
+ },
+ {
+  "slug": "cozy-kitchen-gift-ideas",
+  "name": "Cozy Kitchen Gift Ideas",
+  "board": "Home Gift Ideas",
+  "lead": "Warm, giftable kitchen finds for the tea and coffee lover: a glass teapot with infuser, a stoneware mug set, an acacia wood serving board, waffle weave dish towels and a candle warmer lamp, all in soft neutral tones.",
+  "hero": "https://i.pinimg.com/originals/9b/6b/e2/9b6be21c1e6a2c70b0a2cac30180e3df.jpg",
+  "alt": "Cozy kitchen gift ideas collage: glass teapot with infuser, stoneware mug set, acacia wood serving board, waffle dish towels and candle warmer lamp.",
+  "pin_title": "Cozy Kitchen Gift Ideas for Tea & Coffee Lovers | Christmas Gifts for the Home",
+  "pin_desc": "Cozy kitchen gift ideas for the tea and coffee lover: a glass teapot with infuser, a stoneware mug set, an acacia wood serving board, waffle weave dish towels and a candle warmer lamp, all in warm neutral tones. Shop every piece at the link. Kitchen gift ideas, Christmas gifts for the home, gifts for coffee lovers, tea lover gifts, housewarming gifts. #ad As an Amazon Associate I earn from qualifying purchases.",
+  "items": [
+   {
+    "role": "Glass teapot",
+    "asin": "B01LZSA84J",
+    "name": "HIWARE Glass Teapot with Removable Infuser",
+    "img": "https://m.media-amazon.com/images/I/71TkR7JSRnL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Mug set",
+    "asin": "B0DPGF2NX7",
+    "name": "Ava Nord Stoneware Coffee Mugs (set of 4)",
+    "img": "https://m.media-amazon.com/images/I/71rinQl1raL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Serving board",
+    "asin": "B0B1VZHCFS",
+    "name": "Home Beets Acacia Wood Serving Board with Handle",
+    "img": "https://m.media-amazon.com/images/I/91q5kZk7jIL._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Dish towels",
+    "asin": "B07WK1BMQF",
+    "name": "Homaxy Cotton Waffle Weave Dish Towels (4 pack)",
+    "img": "https://m.media-amazon.com/images/I/817rTTizh4L._AC_SL1000_.jpg"
+   },
+   {
+    "role": "Candle warmer",
+    "asin": "B0CTJGJL2T",
+    "name": "GODONLIF Candle Warmer Lamp with Timer",
+    "img": "https://m.media-amazon.com/images/I/810vcJJDrkL._AC_SL1000_.jpg"
+   }
+  ],
+  "date": "2026-12-06",
+  "promoted": [
+   "2026-12-06"
   ]
  }
 ]
