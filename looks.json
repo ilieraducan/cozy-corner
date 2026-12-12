@@ -12,31 +12,36 @@
     "role": "Knit throw",
     "asin": "B0BR728TB6",
     "name": "L'AGRATY Chunky Knit Throw Blanket",
-    "img": "https://m.media-amazon.com/images/I/81FqA9daRlL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81FqA9daRlL._AC_SL1000_.jpg",
+    "q": "chunky knit throw blanket"
    },
    {
     "role": "Pillow covers",
     "asin": "B0BYMLF7KP",
     "name": "Foindtower Boucle Throw Pillow Covers",
-    "img": "https://m.media-amazon.com/images/I/81vHjX371mL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81vHjX371mL._AC_SL1000_.jpg",
+    "q": "boucle throw pillow covers"
    },
    {
     "role": "Accent chair",
     "asin": "B0DQ1JZ87Y",
     "name": "MAXYOYO Modern Accent Chair",
-    "img": "https://m.media-amazon.com/images/I/715kteyXBlL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/715kteyXBlL._AC_SL1000_.jpg",
+    "q": "modern accent chair"
    },
    {
     "role": "Floor lamp",
     "asin": "B095NXXP8C",
     "name": "Dimmable Standing Floor Lamp",
-    "img": "https://m.media-amazon.com/images/I/61MtYoTeUHL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61MtYoTeUHL._AC_SL1000_.jpg",
+    "q": "dimmable standing floor lamp"
    },
    {
     "role": "Faux olive tree",
     "asin": "B0C1HC9Z3N",
     "name": "Faux Olive Tree with Natural Wood Trunk",
-    "img": "https://m.media-amazon.com/images/I/61RC3C3CLPL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61RC3C3CLPL._AC_SL1000_.jpg",
+    "q": "faux olive tree with natural wood trunk"
    }
   ],
   "hero": "https://i.pinimg.com/originals/b4/37/77/b43777932dde430be73e325bd30962bc.jpg",
@@ -58,31 +63,36 @@
     "role": "Duvet set",
     "asin": "B07QK9CTXR",
     "name": "MooMee Washed Cotton Duvet Cover Set",
-    "img": "https://m.media-amazon.com/images/I/91UeJli0YwL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91UeJli0YwL._AC_SL1000_.jpg",
+    "q": "washed cotton duvet cover set"
    },
    {
     "role": "Cotton throw",
     "asin": "B0GFV6KLL5",
     "name": "Exclusivo Mezcla Cotton Throw Blanket",
-    "img": "https://m.media-amazon.com/images/I/81QIu81sxoL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81QIu81sxoL._AC_SL1000_.jpg",
+    "q": "cotton throw blanket"
    },
    {
     "role": "Table lamps",
     "asin": "B0C4SZBN64",
     "name": "PoKat Modern Ceramic Table Lamp Set",
-    "img": "https://m.media-amazon.com/images/I/71aniBi4LBL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71aniBi4LBL._AC_SL1000_.jpg",
+    "q": "modern ceramic table lamp set"
    },
    {
     "role": "Fluffy rug",
     "asin": "B083J5CC4M",
     "name": "EasyJoy Fluffy Shag Area Rug",
-    "img": "https://m.media-amazon.com/images/I/81g2xRIlMGL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81g2xRIlMGL._AC_SL1000_.jpg",
+    "q": "fluffy shag area rug"
    },
    {
     "role": "Arched mirror",
     "asin": "B09GJL3ZF9",
     "name": "HARRITPURE Arched Wall Mirror",
-    "img": "https://m.media-amazon.com/images/I/71Zv1hE5hGL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71Zv1hE5hGL._AC_SL1000_.jpg",
+    "q": "arched wall mirror"
    }
   ],
   "hero": "https://i.pinimg.com/originals/6c/e0/e1/6ce0e1f30f3a4e5c48612102b0a632d9.jpg",
@@ -104,31 +114,36 @@
     "role": "Pencil tree",
     "asin": "B0DC5K7FHW",
     "name": "6 ft Pre-Lit Pencil Christmas Tree",
-    "img": "https://m.media-amazon.com/images/I/71k5-hiOuXL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71k5-hiOuXL._AC_SL1000_.jpg",
+    "q": "6 ft pre-lit pencil christmas tree"
    },
    {
     "role": "Tree skirt",
     "asin": "B07RT4GT8W",
     "name": "Knit Christmas Tree Skirt",
-    "img": "https://m.media-amazon.com/images/I/81cw4oZ-TDL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81cw4oZ-TDL._AC_SL1000_.jpg",
+    "q": "knit christmas tree skirt"
    },
    {
     "role": "Lit garland",
     "asin": "B00EJ2E1HI",
     "name": "National Tree Company Pre-Lit Garland",
-    "img": "https://m.media-amazon.com/images/I/81MkaqhUh+L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81MkaqhUh+L._AC_SL1000_.jpg",
+    "q": "pre-lit christmas garland"
    },
    {
     "role": "Plaid pillows",
     "asin": "B08KDV1TFY",
     "name": "Christmas Plaid Throw Pillow Covers",
-    "img": "https://m.media-amazon.com/images/I/91a36WeWnhL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91a36WeWnhL._AC_SL1000_.jpg",
+    "q": "christmas plaid throw pillow covers"
    },
    {
     "role": "Flameless candles",
     "asin": "B0C758JXVT",
     "name": "Flameless Pillar Candles with Remote",
-    "img": "https://m.media-amazon.com/images/I/71ewFtEg8NL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71ewFtEg8NL._AC_SL1000_.jpg",
+    "q": "flameless pillar candles with remote"
    }
   ],
   "hero": "https://i.pinimg.com/originals/33/cf/86/33cf86505914b205cde2de72b6065f0f.jpg",
@@ -154,25 +169,29 @@
     "role": "Round mirror",
     "asin": "B08337KZLJ",
     "name": "24\" Round Black Wall Mirror",
-    "img": "https://m.media-amazon.com/images/I/71O0l5LyD1L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71O0l5LyD1L._AC_SL1000_.jpg",
+    "q": "24\" round black wall mirror"
    },
    {
     "role": "Floating shelves",
     "asin": "B0DT5V24MS",
     "name": "BAYKA Floating Shelves",
-    "img": "https://m.media-amazon.com/images/I/8102psLhf5L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/8102psLhf5L._AC_SL1000_.jpg",
+    "q": "floating shelves"
    },
    {
     "role": "Shoe bench",
     "asin": "B0B8CMDLBT",
     "name": "HOOBRO Shoe Storage Bench",
-    "img": "https://m.media-amazon.com/images/I/71eP9fWXPvL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71eP9fWXPvL._AC_SL1000_.jpg",
+    "q": "shoe storage bench"
    },
    {
     "role": "Storage baskets",
     "asin": "B0DGL38TXK",
     "name": "BROWNLILY Handwoven Storage Baskets",
-    "img": "https://m.media-amazon.com/images/I/7128bX5sIhL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/7128bX5sIhL._AC_SL1000_.jpg",
+    "q": "handwoven storage baskets"
    }
   ],
   "hero": "https://i.pinimg.com/originals/c2/dc/89/c2dc89aae2de3d28596f36b290cf27b9.jpg",
@@ -194,31 +213,36 @@
     "role": "Bean bag chair",
     "asin": "B0CTK3PTVK",
     "name": "MAXYOYO Giant Bean Bag Chair",
-    "img": "https://m.media-amazon.com/images/I/71bxaxsnt+L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71bxaxsnt+L._AC_SL1000_.jpg",
+    "q": "giant bean bag chair"
    },
    {
     "role": "Floor lamp",
     "asin": "B0CTH25RZH",
     "name": "PESRAE Floor Lamp with Shelves",
-    "img": "https://m.media-amazon.com/images/I/7121jwamt3L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/7121jwamt3L._AC_SL1000_.jpg",
+    "q": "floor lamp with shelves"
    },
    {
     "role": "Knit pouf",
     "asin": "B0CKYZGZS5",
     "name": "Round Handmade Knit Pouf",
-    "img": "https://m.media-amazon.com/images/I/71lhReEvk2L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71lhReEvk2L._AC_SL1000_.jpg",
+    "q": "round handmade knit pouf"
    },
    {
     "role": "Fairy lights",
     "asin": "B0D2XPRK9T",
     "name": "Dazzle Bright Curtain Fairy Lights",
-    "img": "https://m.media-amazon.com/images/I/81w0NeLSIxL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81w0NeLSIxL._AC_SL1000_.jpg",
+    "q": "curtain fairy lights"
    },
    {
     "role": "Ladder shelf",
     "asin": "B074X7WT6D",
     "name": "VASAGLE Ladder Bookshelf",
-    "img": "https://m.media-amazon.com/images/I/71w8l27BnGL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71w8l27BnGL._AC_SL1000_.jpg",
+    "q": "ladder bookshelf"
    }
   ],
   "hero": "https://i.pinimg.com/originals/c2/1a/b8/c21ab86da4d8f62e9127fa8c9a8173f3.jpg",
@@ -240,31 +264,36 @@
     "role": "Sherpa throw",
     "asin": "B075FDX4BB",
     "name": "PAVILIA Sherpa Fleece Throw Blanket",
-    "img": "https://m.media-amazon.com/images/I/81KbwWsIc8L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81KbwWsIc8L._AC_SL1000_.jpg",
+    "q": "sherpa fleece throw blanket"
    },
    {
     "role": "Candle warmer lamp",
     "asin": "B0CTJGJL2T",
     "name": "GODONLIF Candle Warmer Lamp with Timer",
-    "img": "https://m.media-amazon.com/images/I/810vcJJDrkL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/810vcJJDrkL._AC_SL1000_.jpg",
+    "q": "candle warmer lamp with timer"
    },
    {
     "role": "Mug set",
     "asin": "B08HVLJBF6",
     "name": "Bosmarlin Stoneware Mug Set of 2",
-    "img": "https://m.media-amazon.com/images/I/61arMkVIFCL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61arMkVIFCL._AC_SL1000_.jpg",
+    "q": "stoneware mug set of 2"
    },
    {
     "role": "Diffuser",
     "asin": "B07CZDNPPY",
     "name": "BZseed Wood Grain Aroma Diffuser",
-    "img": "https://m.media-amazon.com/images/I/713iDCVW9xL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/713iDCVW9xL._AC_SL1000_.jpg",
+    "q": "wood grain aroma diffuser"
    },
    {
     "role": "Fuzzy slippers",
     "asin": "B0BYNYWKC7",
     "name": "EverFoams Fuzzy Memory Foam Slippers",
-    "img": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1000_.jpg",
+    "q": "fuzzy memory foam slippers"
    }
   ],
   "hero": "https://i.pinimg.com/originals/1f/6b/7e/1f6b7effce810df276ea21638295e201.jpg",
@@ -286,31 +315,36 @@
     "role": "Plaid ornaments",
     "asin": "B08L8YG8N9",
     "name": "Buffalo Plaid Fabric Ball Ornaments (9 pcs)",
-    "img": "https://m.media-amazon.com/images/I/81jDPIi39XL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81jDPIi39XL._AC_SL1000_.jpg",
+    "q": "buffalo plaid fabric ball ornaments"
    },
    {
     "role": "Plaid ribbon",
     "asin": "B0811G84X6",
     "name": "Whaline Red & Black Plaid Wired Ribbon (3 rolls)",
-    "img": "https://m.media-amazon.com/images/I/918YZ-YsFaL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/918YZ-YsFaL._AC_SL1000_.jpg",
+    "q": "red & black plaid wired ribbon"
    },
    {
     "role": "Bead garland",
     "asin": "B08H2BWZVV",
     "name": "WILLBOND Red Wood Bead Garland",
-    "img": "https://m.media-amazon.com/images/I/71EOia-ijKL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71EOia-ijKL._AC_SL1000_.jpg",
+    "q": "red wood bead garland"
    },
    {
     "role": "Tree skirt",
     "asin": "B07V3ZNLNR",
     "name": "AISENO 48\" Burlap Buffalo Plaid Tree Skirt",
-    "img": "https://m.media-amazon.com/images/I/81Kj8nbk4EL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81Kj8nbk4EL._AC_SL1000_.jpg",
+    "q": "48\" burlap buffalo plaid tree skirt"
    },
    {
     "role": "Bow tree topper",
     "asin": "B08M3JRMB1",
     "name": "Buffalo Plaid Burlap Bow Tree Topper",
-    "img": "https://m.media-amazon.com/images/I/81FxyUBQ7YL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81FxyUBQ7YL._AC_SL1000_.jpg",
+    "q": "buffalo plaid burlap bow tree topper"
    }
   ],
   "hero": "https://i.pinimg.com/originals/df/bc/92/dfbc9259edfb6cca9ef2e88c406a7c6f.jpg",
@@ -336,31 +370,36 @@
     "role": "Welcome mat",
     "asin": "B07THN5B78",
     "name": "PLUS Haven Coco Coir Welcome Doormat",
-    "img": "https://m.media-amazon.com/images/I/91-5zC8n2yL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91-5zC8n2yL._AC_SL1000_.jpg",
+    "q": "coco coir welcome doormat"
    },
    {
     "role": "Serving board",
     "asin": "B0B1VZHCFS",
     "name": "Home Beets Acacia Wood Serving Board with Handle",
-    "img": "https://m.media-amazon.com/images/I/91q5kZk7jIL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91q5kZk7jIL._AC_SL1000_.jpg",
+    "q": "acacia wood serving board with handle"
    },
    {
     "role": "Vase set",
     "asin": "B0DFWMH1VM",
     "name": "ooit Neutral Ceramic Vase Set of 3",
-    "img": "https://m.media-amazon.com/images/I/61oKILIc1wL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61oKILIc1wL._AC_SL1000_.jpg",
+    "q": "neutral ceramic vase set of 3"
    },
    {
     "role": "Faux plants",
     "asin": "B08ZSXD1BR",
     "name": "Coferset Faux Eucalyptus Potted Plants (2 pack)",
-    "img": "https://m.media-amazon.com/images/I/81b0GCf0zdL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81b0GCf0zdL._AC_SL1000_.jpg",
+    "q": "faux eucalyptus potted plants"
    },
    {
     "role": "Dish towels",
     "asin": "B07WK1BMQF",
     "name": "Homaxy Cotton Waffle Weave Dish Towels (4 pack)",
-    "img": "https://m.media-amazon.com/images/I/817rTTizh4L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/817rTTizh4L._AC_SL1000_.jpg",
+    "q": "cotton waffle weave dish towels"
    }
   ],
   "hero": "https://i.pinimg.com/originals/b7/0b/b0/b70bb02879d125bdabee1823b3b96dfd.jpg",
@@ -383,31 +422,36 @@
     "role": "Lit garland",
     "asin": "B0FCYDYBQ8",
     "name": "9 ft Pre-Lit Christmas Garland with Pine Cones & Berries",
-    "img": "https://m.media-amazon.com/images/I/81muwNEmW6L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81muwNEmW6L._AC_SL1000_.jpg",
+    "q": "9 ft pre-lit christmas garland with pine cones & berries"
    },
    {
     "role": "Knit stockings",
     "asin": "B0B42BTXLK",
     "name": "Fesciory Red Cable Knit Christmas Stockings (6 pack)",
-    "img": "https://m.media-amazon.com/images/I/91qrk9faRML._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91qrk9faRML._AC_SL1000_.jpg",
+    "q": "red cable knit christmas stockings"
    },
    {
     "role": "Stocking holders",
     "asin": "B0D8KXXP25",
     "name": "Black Metal Christmas Stocking Holders (6 pack)",
-    "img": "https://m.media-amazon.com/images/I/71vFYUQzg9L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71vFYUQzg9L._AC_SL1000_.jpg",
+    "q": "black metal christmas stocking holders"
    },
    {
     "role": "Red candles",
     "asin": "B0D2189GB9",
     "name": "Red Flameless Flickering LED Pillar Candles (set of 3)",
-    "img": "https://m.media-amazon.com/images/I/71xXAedkNcL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71xXAedkNcL._AC_SL1000_.jpg",
+    "q": "red flameless flickering led pillar candles"
    },
    {
     "role": "Lanterns",
     "asin": "B0CSP2QJ5F",
     "name": "Black Metal Farmhouse Candle Lanterns (set of 2)",
-    "img": "https://m.media-amazon.com/images/I/71u-eG0JhuL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71u-eG0JhuL._AC_SL1000_.jpg",
+    "q": "black metal farmhouse candle lanterns"
    }
   ],
   "date": "2026-12-04",
@@ -431,31 +475,36 @@
     "role": "Knit throw",
     "asin": "B0HDCND6JZ",
     "name": "Amélie Home Cable Faux Sherpa Knit Throw",
-    "img": "https://m.media-amazon.com/images/I/816Q98Er5tL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/816Q98Er5tL._AC_SL1000_.jpg",
+    "q": "cable faux sherpa knit throw"
    },
    {
     "role": "Glass teapot",
     "asin": "B01LZSA84J",
     "name": "HIWARE Glass Teapot with Removable Infuser",
-    "img": "https://m.media-amazon.com/images/I/71TkR7JSRnL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71TkR7JSRnL._AC_SL1000_.jpg",
+    "q": "glass teapot with removable infuser"
    },
    {
     "role": "Mug set",
     "asin": "B0DPGF2NX7",
     "name": "Ava Nord Stoneware Coffee Mugs (set of 4)",
-    "img": "https://m.media-amazon.com/images/I/71rinQl1raL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71rinQl1raL._AC_SL1000_.jpg",
+    "q": "stoneware coffee mugs"
    },
    {
     "role": "Cloud socks",
     "asin": "B09319MZJN",
     "name": "Unboxme Fuzzy Cloud Socks for Women",
-    "img": "https://m.media-amazon.com/images/I/81pYp1eOk0L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81pYp1eOk0L._AC_SL1000_.jpg",
+    "q": "fuzzy cloud socks for women"
    },
    {
     "role": "Bath tray",
     "asin": "B0CBXLYHJG",
     "name": "Banlilu Bamboo Bathtub Tray Caddy",
-    "img": "https://m.media-amazon.com/images/I/61WBoa9RRsL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61WBoa9RRsL._AC_SL1000_.jpg",
+    "q": "bamboo bathtub tray caddy"
    }
   ],
   "date": "2026-12-04",
@@ -477,31 +526,36 @@
     "role": "Table runner",
     "asin": "B0CFHGL33K",
     "name": "Snowkingdom Black & Gold Glitter Foil Table Runners (2 pack)",
-    "img": "https://m.media-amazon.com/images/I/91OIIY0a3+L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91OIIY0a3+L._AC_SL1000_.jpg",
+    "q": "black & gold glitter foil table runners"
    },
    {
     "role": "Gold chargers",
     "asin": "B07SVCRRPM",
     "name": "MAONAME Gold Reef Charger Plates (set of 6)",
-    "img": "https://m.media-amazon.com/images/I/81X2g64FVDL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81X2g64FVDL._AC_SL1000_.jpg",
+    "q": "gold reef charger plates"
    },
    {
     "role": "Foil napkins",
     "asin": "B0FRFQDZ2L",
     "name": "IANFEPH Black & Gold Foil New Year's Eve Napkins (100 pack)",
-    "img": "https://m.media-amazon.com/images/I/81yxIW+qUtL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81yxIW+qUtL._AC_SL1000_.jpg",
+    "q": "black & gold foil new year's eve napkins"
    },
    {
     "role": "Centerpiece signs",
     "asin": "B0HJ4CJ45J",
     "name": "Moucuny Happy New Year Wooden Block Signs (4 pcs)",
-    "img": "https://m.media-amazon.com/images/I/81Ch+AO0y4L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81Ch+AO0y4L._AC_SL1000_.jpg",
+    "q": "happy new year wooden block signs"
    },
    {
     "role": "Candle holders",
     "asin": "B0H2VJJ6CG",
     "name": "SUJUN Gold Taper Candle Holders (set of 3)",
-    "img": "https://m.media-amazon.com/images/I/81n4UxtmoXL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81n4UxtmoXL._AC_SL1000_.jpg",
+    "q": "gold taper candle holders"
    }
   ],
   "date": "2026-12-05",
@@ -523,31 +577,36 @@
     "role": "Chunky knit throw",
     "asin": "B0BR728TB6",
     "name": "L'AGRATY Chunky Knit Throw Blanket",
-    "img": "https://m.media-amazon.com/images/I/81FqA9daRlL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81FqA9daRlL._AC_SL1000_.jpg",
+    "q": "chunky knit throw blanket"
    },
    {
     "role": "Boucle pillows",
     "asin": "B0BYMLF7KP",
     "name": "Foindtower Boucle Throw Pillow Covers",
-    "img": "https://m.media-amazon.com/images/I/81vHjX371mL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81vHjX371mL._AC_SL1000_.jpg",
+    "q": "boucle throw pillow covers"
    },
    {
     "role": "Table lamps",
     "asin": "B0C4SZBN64",
     "name": "PoKat Modern Ceramic Table Lamp Set (pair)",
-    "img": "https://m.media-amazon.com/images/I/71aniBi4LBL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71aniBi4LBL._AC_SL1000_.jpg",
+    "q": "modern ceramic table lamp set"
    },
    {
     "role": "Fairy lights",
     "asin": "B0D2XPRK9T",
     "name": "Dazzle Bright Curtain Fairy Lights",
-    "img": "https://m.media-amazon.com/images/I/81w0NeLSIxL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/81w0NeLSIxL._AC_SL1000_.jpg",
+    "q": "curtain fairy lights"
    },
    {
     "role": "Knit pouf",
     "asin": "B0CKYZGZS5",
     "name": "Round Handmade Knit Pouf",
-    "img": "https://m.media-amazon.com/images/I/71lhReEvk2L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71lhReEvk2L._AC_SL1000_.jpg",
+    "q": "round handmade knit pouf"
    }
   ],
   "date": "2026-12-05",
@@ -569,31 +628,36 @@
     "role": "Glass teapot",
     "asin": "B01LZSA84J",
     "name": "HIWARE Glass Teapot with Removable Infuser",
-    "img": "https://m.media-amazon.com/images/I/71TkR7JSRnL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71TkR7JSRnL._AC_SL1000_.jpg",
+    "q": "glass teapot with removable infuser"
    },
    {
     "role": "Mug set",
     "asin": "B0DPGF2NX7",
     "name": "Ava Nord Stoneware Coffee Mugs (set of 4)",
-    "img": "https://m.media-amazon.com/images/I/71rinQl1raL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/71rinQl1raL._AC_SL1000_.jpg",
+    "q": "stoneware coffee mugs"
    },
    {
     "role": "Serving board",
     "asin": "B0B1VZHCFS",
     "name": "Home Beets Acacia Wood Serving Board with Handle",
-    "img": "https://m.media-amazon.com/images/I/91q5kZk7jIL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/91q5kZk7jIL._AC_SL1000_.jpg",
+    "q": "acacia wood serving board with handle"
    },
    {
     "role": "Dish towels",
     "asin": "B07WK1BMQF",
     "name": "Homaxy Cotton Waffle Weave Dish Towels (4 pack)",
-    "img": "https://m.media-amazon.com/images/I/817rTTizh4L._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/817rTTizh4L._AC_SL1000_.jpg",
+    "q": "cotton waffle weave dish towels"
    },
    {
     "role": "Candle warmer",
     "asin": "B0CTJGJL2T",
     "name": "GODONLIF Candle Warmer Lamp with Timer",
-    "img": "https://m.media-amazon.com/images/I/810vcJJDrkL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/810vcJJDrkL._AC_SL1000_.jpg",
+    "q": "candle warmer lamp with timer"
    }
   ],
   "date": "2026-12-06",
